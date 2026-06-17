@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-dark bg-white;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply inline-block px-8 py-3 border border-gold text-gold font-sans tracking-widest text-sm uppercase transition-all duration-300 hover:bg-gold hover:text-white;
+  }
+
+  .btn-gold-filled {
+    @apply inline-block px-8 py-3 bg-gold text-white font-sans tracking-widest text-sm uppercase transition-all duration-300 hover:bg-gold-dark;
+  }
+
+  .section-title {
+    @apply font-serif text-3xl md:text-4xl text-dark mb-2;
+  }
+
+  .gold-divider {
+    @apply flex items-center justify-center gap-3 my-4;
+  }
+
+  .gold-divider::before,
+  .gold-divider::after {
+    content: '';
+    @apply block h-px w-16 bg-gold;
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+
+# Fichiers sources bruts à la racine (déjà copiés dans public/images/)
+/*.png
+/*.jpg
+/642458221_17914061187330635_6973616420089765475_n.jpg
